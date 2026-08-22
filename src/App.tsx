@@ -1,58 +1,34 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import Header from './components/Header';
 import Home from './sections/Home';
 import Journey from './sections/Journey';
 import Projects from './sections/Projects';
 import Skills from './sections/Skills';
 import Contact from './sections/Contact';
+import { useActiveSection } from './hooks/useActiveSection';
+import { HOME_INFO } from './data/portfolioData';
+
+const SECTIONS = ['home', 'journey', 'projects', 'skills', 'contact'];
 
 export default function App() {
-  const [activeSection, setActiveSection] = useState('home');
-
-  useEffect(() => {
-    const handleScroll = () => {
-      const sections = ['home', 'journey', 'projects', 'skills', 'contact'];
-      
-      const scrollPosition = window.scrollY;
-      const windowHeight = window.innerHeight;
-      const documentHeight = document.documentElement.scrollHeight;
-
-      if (scrollPosition + windowHeight >= documentHeight - 50) {
-        setActiveSection('contact');
-        return;
-      }
-
-      let currentSection = sections[0];
-      const offsetMargin = windowHeight * 0.35;
-
-      for (const sectionId of sections) {
-        const element = document.getElementById(sectionId);
-        if (element) {
-          const top = element.getBoundingClientRect().top;
-          if (top <= offsetMargin) {
-            currentSection = sectionId;
-          }
-        }
-      }
-
-      setActiveSection(currentSection);
-    };
-
-    handleScroll();
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  const activeSection = useActiveSection(SECTIONS);
 
   const scrollToSection = (id: string) => {
-    setActiveSection(id);
     const element = document.getElementById(id);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      const headerOffset = 70;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
     }
   };
 
   const handleDownloadCV = () => {
-    window.print();
+    window.open(HOME_INFO.cvUrl, '_blank', 'noopener,noreferrer');
   };
 
   return (
