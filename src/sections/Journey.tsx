@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { GraduationCap, Briefcase } from 'lucide-react';
 import { JOBS_DATA, EDUCATION_DATA } from '../data/portfolioData';
 import { TimelineCard } from '../components/TimelineCard';
 
@@ -24,17 +23,14 @@ export default function Journey() {
             aria-selected={isWork}
             aria-controls="tabpanel-work"
             onClick={() => setActiveTab('work')}
-            className={`w-1/2 flex items-center justify-center gap-2 sm:gap-3 py-2 transition-all duration-150 cursor-pointer text-sm sm:text-lg md:text-xl font-extrabold tracking-tight ${
+            className={`w-1/2 flex items-center justify-center gap-2 py-2 transition-all duration-150 cursor-pointer text-sm sm:text-base md:text-lg font-bold tracking-tight ${
               isWork 
-                ? 'text-white' 
+                ? 'text-white border-b-2 border-[#58a6ff]' 
                 : 'text-[#8b949e] hover:text-[#c9d1d9]'
             }`}
           >
-            <Briefcase className="w-5 h-5 sm:w-6 sm:h-6 shrink-0 text-[#58a6ff]" aria-hidden="true" />
             <span>Experiência Profissional</span>
           </button>
-          
-          <span className="text-[#30363d] select-none px-2 text-sm sm:text-lg md:text-xl font-light" aria-hidden="true">|</span>
           
           <button
             role="tab"
@@ -42,13 +38,12 @@ export default function Journey() {
             aria-selected={!isWork}
             aria-controls="tabpanel-education"
             onClick={() => setActiveTab('education')}
-            className={`w-1/2 flex items-center justify-center gap-2 sm:gap-3 py-2 transition-all duration-150 cursor-pointer text-sm sm:text-lg md:text-xl font-extrabold tracking-tight ${
+            className={`w-1/2 flex items-center justify-center gap-2 py-2 transition-all duration-150 cursor-pointer text-sm sm:text-base md:text-lg font-bold tracking-tight ${
               !isWork 
-                ? 'text-white' 
+                ? 'text-white border-b-2 border-[#58a6ff]' 
                 : 'text-[#8b949e] hover:text-[#c9d1d9]'
             }`}
           >
-            <GraduationCap className="w-5 h-5 sm:w-6 sm:h-6 shrink-0 text-[#58a6ff]" aria-hidden="true" />
             <span>Formação & Certificados</span>
           </button>
         </div>

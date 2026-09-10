@@ -16,9 +16,8 @@ export default function Skills() {
         />
 
         <div className="space-y-4">
-          <h3 className="text-xs font-mono font-bold text-[#8b949e] uppercase tracking-wider flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#58a6ff]" aria-hidden="true"></span>
-            <span>Competências Principais (Core)</span>
+          <h3 className="text-xs font-semibold text-[#8b949e] uppercase tracking-wider">
+            Competências Principais (Core)
           </h3>
 
           <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3" aria-label="Tecnologias Core">
@@ -29,9 +28,8 @@ export default function Skills() {
         </div>
 
         <div className="space-y-4 pt-4 border-t border-[#30363d]/40">
-          <h3 className="text-xs font-mono font-bold text-[#8b949e] uppercase tracking-wider flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-amber-500" aria-hidden="true"></span>
-            <span>Estudos & No Radar</span>
+          <h3 className="text-xs font-semibold text-[#8b949e] uppercase tracking-wider">
+            Estudos & No Radar
           </h3>
 
           <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3" aria-label="Tecnologias em Estudo">

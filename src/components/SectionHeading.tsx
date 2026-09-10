@@ -8,19 +8,17 @@ interface SectionHeadingProps {
 }
 
 export const SectionHeading: React.FC<SectionHeadingProps> = ({
-  icon,
   title,
   description,
   className = ''
 }) => {
   return (
-    <div className={`space-y-1 ${className}`}>
-      <h2 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight flex items-center gap-2">
-        {icon && <span className="text-[#58a6ff] shrink-0">{icon}</span>}
-        <span>{title}</span>
+    <div className={`space-y-1.5 ${className}`}>
+      <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
+        {title}
       </h2>
       {description && (
-        <p className="text-xs sm:text-sm text-[#8b949e]">
+        <p className="text-xs sm:text-sm text-[#8b949e] font-normal leading-relaxed">
           {description}
         </p>
       )}

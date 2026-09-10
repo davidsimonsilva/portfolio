@@ -10,9 +10,9 @@ interface HeaderProps {
 
 const MENU_ITEMS: NavItem[] = [
   { id: 'home', label: 'Início' },
-  { id: 'journey', label: 'Experiência' },
   { id: 'projects', label: 'Projetos' },
   { id: 'skills', label: 'Skills' },
+  { id: 'journey', label: 'Experiência' },
   { id: 'contact', label: 'Contato' }
 ];
 
@@ -29,14 +29,14 @@ export default function Header({ activeSection, scrollToSection, onDownloadCV }:
       <div className="max-w-5xl mx-auto px-6 py-3 flex items-center justify-between">
         <button 
           onClick={() => scrollToSection('home')}
-          className="flex items-center gap-2.5 font-bold font-mono tracking-tight text-white text-xs hover:opacity-90 transition-all cursor-pointer group"
+          className="flex items-center gap-2.5 font-bold tracking-tight text-white text-xs hover:opacity-90 transition-all cursor-pointer group"
           aria-label="David Simon - Voltar ao início"
         >
           <span className="relative flex h-2 w-2" aria-hidden="true">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
           </span>
-          <span className="text-white font-mono font-extrabold tracking-wider text-xs">DAVID SIMON</span>
+          <span className="text-white font-bold tracking-wider text-xs">DAVID SIMON</span>
         </button>
 
         <nav 

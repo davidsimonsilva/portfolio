@@ -8,7 +8,7 @@ import Contact from './sections/Contact';
 import { useActiveSection } from './hooks/useActiveSection';
 import { HOME_INFO } from './data/portfolioData';
 
-const SECTIONS = ['home', 'journey', 'projects', 'skills', 'contact'];
+const SECTIONS = ['home', 'projects', 'skills', 'journey', 'contact'];
 
 export default function App() {
   const activeSection = useActiveSection(SECTIONS);
@@ -41,11 +41,12 @@ export default function App() {
 
       <main className="flex-1 max-w-5xl w-full mx-auto px-6 sm:px-8 mt-20 md:mt-24 pb-16">
         <Home />
-        <Journey />
         <Projects />
         <Skills />
+        <Journey />
         <Contact />
       </main>
     </div>
   );
 }
+

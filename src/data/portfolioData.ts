@@ -12,15 +12,15 @@ export const HOME_CORE_STACKS: string[] = [
 
 export const HOME_INFO = {
   name: "David Simon",
-  role: "Desenvolvedor Front-end & Analista de Sistemas",
-  bioPart1: "Atuo no desenvolvimento de aplicações corporativas com ",
-  bioHighlight: "React e TypeScript",
-  bioPart2: ", participando da construção de interfaces, integração com APIs e evolução contínua de produtos digitais. Minha experiência passa por sistemas utilizados por diferentes perfis de usuários, onde qualidade, manutenção e entendimento do negócio são tão importantes quanto o código. Atualmente contribuo para o planejamento de uma plataforma voltada à digitalização de operações rurais.",
+  role: "Desenvolvedor de Software",
+  bioPart1: "Atuo há ",
+  bioHighlight: "5+ anos no desenvolvimento de aplicações corporativas web e mobile com React, React Native e TypeScript",
+  bioPart2: ", participando da construção de interfaces, integração com APIs e evolução contínua de produtos digitais. Minha experiência passa por sistemas utilizados por diferentes perfis de usuários, onde qualidade, manutenção e entendimento do negócio são tão importantes quanto o código. Expandindo minha atuação para o ecossistema Full-stack com Node.js, atualmente contribuo também para o planejamento de uma plataforma voltada à digitalização de operações rurais.",
   email: "dsimongomes@gmail.com",
   linkedin: "https://www.linkedin.com/in/david-simon-gomes/",
   github: "https://github.com/davidsimonsilva",
   cvUrl: "/David_Simon_CV.pdf",
-  cvFileName: "David_Simon_CV_FrontEnd.pdf"
+  cvFileName: "David_Simon_CV_Software_Engineer.pdf"
 };
 
 export const JOBS_DATA: Job[] = [
@@ -90,7 +90,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     logoUrl: "https://www.google.com/s2/favicons?domain=dio.me&sz=128",
     duration: "Janeiro de 2026 – Maio de 2026",
     location: "Online",
-    highlight: "Formação intensiva em desenvolvimento back-end do zero. Primeiro contato prático com arquitetura de APIs RESTful, modelagem de dados, orientação a objetos e aceleração de desenvolvimento com IA e LLMs.",
+    highlight: "Formação intensiva em desenvolvimento back-end com Python do zero. Primeiro contato prático com arquitetura de APIs RESTful (FastAPI), modelagem de dados, orientação a objetos e aceleração de desenvolvimento com IA e LLMs.",
     skills: ["Python", "FastAPI", "API Rest", "Banco de Dados", "GitHub", "Engenharia de Prompt", "GitHub Copilot", "POO", "IA", "LLMs"],
     isCert: true
   },
@@ -102,7 +102,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     logoUrl: "https://www.google.com/s2/favicons?domain=anhanguera.com&sz=128",
     duration: "Setembro de 2021 – Dezembro de 2023",
     location: "Uberaba, MG",
-    highlight: "Foco em engenharia de software, modelagem de sistemas estruturados, banco de dados relacionais e aplicação de processos ágeis integrados.",
+    highlight: "Graduação focada em Engenharia de Software e Desenvolvimento de Sistemas, abrangendo análise e modelagem de dados, algoritmos e POO, arquitetura de software, desenvolvimento web e mobile, UI/UX, computação em nuvem, redes e segurança.",
     skills: ["Desenvolvimento de Software", "Banco de Dados", "Modelagem de Sistemas", "Redes de Computadores", "Metodologias Ágeis", "UI/UX & Produto"],
     isCert: false
   },
@@ -136,11 +136,11 @@ export const PROJECTS_DATA: Project[] = [
   {
     id: "store-lab",
     title: "Store-lab",
-    description: "Simulador de e-commerce completo com 4 departamentos de produtos, busca inteligente por palavras-chave, carrinho de compras dinâmico e fluxo de checkout com autenticação. Projeto focado na usabilidade, organização de código e design responsivo.",
+    description: "Aplicação de e-commerce completa com catálogo por departamentos, busca em tempo real por palavras-chave, carrinho dinâmico e checkout estruturado. Desenvolvido com foco em componentização limpa, usabilidade e interface responsiva.",
     liveUrl: "https://store-lab-six.vercel.app/",
     sourceUrl: "https://github.com/davidsimonsilva/store-lab",
     imageUrl: "/store-lab.png",
-    tags: ["React", "TypeScript", "Material-UI", "E-Commerce", "Design Responsivo"],
+    tags: ["React", "TypeScript", "Material UI"],
     mockupHeader: {
       icon: "🧪",
       title: "STORE-LAB",
@@ -159,10 +159,10 @@ export const PROJECTS_DATA: Project[] = [
   {
     id: "llm-case",
     title: "LLM Autonomy Case Study",
-    description: "Estudo prático comparando a autonomia de 10 modelos de Inteligência Artificial na criação de uma aplicação web bancária completa. Avalia a capacidade de cada IA para gerar código, integrar APIs e resolver erros do início ao fim sem intervenção manual.",
+    description: "Estudo comparativo prático avaliando 10 modelos de IA no desenvolvimento autônomo de uma aplicação bancária completa. Analisa a capacidade de cada modelo para estruturar código, consumir APIs e corrigir falhas sem intervenção manual.",
     sourceUrl: "https://github.com/davidsimonsilva/llm-case-study",
     imageUrl: "/llm-case.png",
-    tags: ["Inteligência Artificial", "React", "Python", "FastAPI", "Estudo Prático"],
+    tags: ["React", "Python", "Inteligência Artificial"],
     mockupHeader: {
       icon: "🤖",
       title: "LLM AUTONOMY",
@@ -180,10 +180,10 @@ export const PROJECTS_DATA: Project[] = [
   {
     id: "boot-camp-python-desafio",
     title: "Desafios Python — DIO & Back-end",
-    description: "Conjunto de soluções e APIs desenvolvidas em Python para praticar lógica, orientação a objetos e desenvolvimento back-end. Inclui simulação de sistema bancário, autenticação segura de usuários e integração com ferramentas de aprendizagem com IA.",
+    description: "Conjunto de desafios e soluções em Python focados em orientação a objetos, lógica aplicada e criação de APIs REST com FastAPI. Inclui simulação de sistema bancário, autenticação e integração com assistentes de IA.",
     sourceUrl: "https://github.com/davidsimonsilva/boot-camp-python-desafio",
     imageUrl: "/python-desafio.png",
-    tags: ["Python", "FastAPI", "Back-end", "APIs REST", "Banco de Dados"],
+    tags: ["Python", "FastAPI", "APIs REST"],
     mockupHeader: {
       icon: "🐍",
       title: "boot-camp-python",
@@ -340,3 +340,4 @@ export const CONTACT_INFO_DATA: ContactInfoItem[] = [
     iconName: "github"
   }
 ];
+

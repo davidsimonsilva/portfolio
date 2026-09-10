@@ -35,29 +35,26 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
         </a>
       ) : (
         <InteractiveMockup screenBg="bg-[#0b0f19]" ariaLabel={`Pré-visualização do projeto ${project.title}`}>
-          <div className="w-full h-full p-2 flex flex-col justify-between text-left select-none text-[7px] sm:text-[8px] font-mono">
+          <div className="w-full h-full p-2.5 flex flex-col justify-between text-left select-none text-[8px]">
             <div className="flex items-center justify-between border-b border-gray-800/60 pb-1">
-              <span className="font-extrabold text-blue-400 flex items-center gap-1">
-                <span>{project.mockupHeader.icon}</span> {project.mockupHeader.title}
+              <span className="font-bold text-[#58a6ff]">
+                {project.mockupHeader.title}
               </span>
-              <span className="text-[6px] text-blue-300">{project.mockupHeader.badge}</span>
+              <span className="text-[7px] text-[#8b949e] font-medium">{project.mockupHeader.badge}</span>
             </div>
 
-            <div className="space-y-0.5 text-[6px] text-gray-300 leading-tight">
+            <div className="space-y-1 text-[7px] text-gray-300 leading-tight">
               {project.mockupRows.map((row, idx) => (
-                <div key={idx} className="flex justify-between items-center bg-[#161b22] px-1 py-0.5 rounded border border-[#30363d]">
-                  <span className="text-gray-400">{row.label}</span>
-                  <span className={
-                    row.color === 'emerald' ? 'text-emerald-400' : 
-                    row.color === 'purple' ? 'text-purple-300' : 'text-blue-400'
-                  }>
+                <div key={idx} className="flex justify-between items-center bg-[#161b22] px-1.5 py-0.5 rounded border border-[#30363d]">
+                  <span className="text-[#8b949e]">{row.label}</span>
+                  <span className="text-white font-medium">
                     {row.value}
                   </span>
                 </div>
               ))}
             </div>
 
-            <div className="bg-blue-500/10 border border-blue-500/20 px-1 py-0.5 rounded flex justify-between items-center text-[6px] font-mono text-blue-300">
+            <div className="bg-[#1f6feb]/10 border border-[#1f6feb]/20 px-1.5 py-0.5 rounded flex justify-between items-center text-[7px] text-[#58a6ff]">
               <span>{project.mockupFooter.left}</span>
               <span>{project.mockupFooter.right}</span>
             </div>

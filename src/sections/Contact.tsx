@@ -24,7 +24,7 @@ export default function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`${info.name}: ${info.value}`}
-                className="p-4 bg-[#161b22] hover:bg-[#1c2128] border border-[#30363d] hover:border-[#8b949e]/40 rounded-xl flex items-center gap-4 transition-all duration-200 group"
+                className="p-4 bg-[#161b22] hover:bg-[#1c2128] border border-[#30363d] hover:border-[#58a6ff]/50 rounded-xl flex items-center gap-4 transition-all duration-200 group cursor-pointer"
               >
                 <div className="p-2.5 bg-[#21262d] border border-[#30363d] rounded-lg group-hover:bg-[#30363d] transition-colors" aria-hidden="true">
                   {info.iconName === 'mail' ? (
@@ -36,10 +36,10 @@ export default function Contact() {
                   )}
                 </div>
                 <div className="space-y-0.5">
-                  <h3 className="text-xs font-bold text-[#8b949e] uppercase tracking-wider">
+                  <h3 className="text-xs font-semibold text-[#8b949e] uppercase tracking-wider">
                     {info.name}
                   </h3>
-                  <p className="text-xs font-mono text-white">
+                  <p className="text-xs font-medium text-white">
                     {info.value}
                   </p>
                 </div>
